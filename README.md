@@ -48,4 +48,6 @@ The main objective is to identify potentially fake news using machine learning a
 - Deploy the application online
 
 ## Author
-Student Project – Fake News Detection
+SUDHEER D
+
+Fake News Detection
