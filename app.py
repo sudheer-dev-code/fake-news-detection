@@ -38,7 +38,10 @@ def load_data():
     data = data[["text", "label"]].dropna()
     data["text"] = data["text"].astype(str).str.strip()
     data["label"] = data["label"].astype(str).str.strip().str.upper()
-
+data["label"] = data["label"].replace({
+    "0": "FAKE",
+    "1": "REAL"
+})
     data = data[data["text"] != ""]
     data = data[data["label"].isin(["REAL", "FAKE"])]
     data = data.drop_duplicates()
