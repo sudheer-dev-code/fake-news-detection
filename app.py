@@ -36,17 +36,17 @@ def load_data():
         raise ValueError("news.csv must contain text and label columns.")
 
     
-    data = data[["text", "label"]].dropna()
-        data["text"] = data["text"].astype(str).str.strip()
-        data["label"] = data["label"].astype(str).str.strip().str.upper()
-        data["label"] = data["label"].replace({
+   data = data[["text", "label"]].dropna()
+   data["text"] = data["text"].astype(str).str.strip()
+   data["label"] = data["label"].astype(str).str.strip().str.upper()
+   data["label"] = data["label"].replace({
             "0": "FAKE",
             "1": "REAL"
         })
-        data = data[data["text"] != ""]
-        data = data[data["label"].isin(["REAL", "FAKE"])]
-        data = data.drop_duplicates()
-        return data
+   data = data[data["text"] != ""]
+   data = data[data["label"].isin(["REAL", "FAKE"])]
+   data = data.drop_duplicates()
+   return data
 
 try:
     data = load_data()
