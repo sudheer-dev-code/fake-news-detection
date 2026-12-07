@@ -1,53 +1,77 @@
-# Fake News Detection System
+Fake News Detection System
 
-## Project Overview
-Fake News Detection System is a machine learning project that predicts whether a news headline is REAL or FAKE.
+Project Overview
 
-## Objective
-The main objective is to identify potentially fake news using machine learning and natural language processing techniques.
+The Fake News Detection System is a machine learning web application that predicts whether a given news article is likely to be REAL or FAKE.
 
-## Technologies Used
+The application uses Natural Language Processing (NLP) and machine learning techniques to analyze news text and display a prediction.
+
+Note: This tool predicts based on learned text patterns. It does not independently verify news facts.
+
+Technologies Used
+
 - Python
 - Machine Learning
+- Natural Language Processing (NLP)
+- TF-IDF Vectorization
+- Logistic Regression
+- Streamlit
 - Pandas
 - Scikit-learn
-- TF-IDF
-- Streamlit
 
-## Features
-- Enter a news headline
-- Analyze the entered news
-- Predict REAL or FAKE
-- Simple web interface
-- Display model accuracy
+Dataset
 
-## How to Run
+- Dataset file: "balanced_news.csv.gz"
+- Records after cleaning: 9,674
+- Categories: REAL and FAKE
+- Text and label columns are used for training.
 
-1. Install Python.
-2. Install the required libraries:
+Model Evaluation
 
-   pip install -r requirements.txt
+The model was evaluated using a held-out test dataset.
 
-3. Run the application:
+Metric| Result
+Test Accuracy| 90.54%
+FAKE Precision| 92.92%
+FAKE Recall| 88.34%
+FAKE F1-score| 90.57%
 
-   streamlit run app.py
+Features
 
-4. Open the URL provided in the terminal.
+- Predicts REAL or FAKE news labels.
+- Accepts news headlines or article text.
+- Displays dataset information.
+- Shows model evaluation metrics.
+- Provides a simple Streamlit interface.
 
-## Project Files
-- app.py – Streamlit web application
-- main.py – Python program
-- news.csv – Dataset
-- requirements.txt – Required libraries
+How to Run the Project
 
-## Future Enhancements
-- Use a larger dataset
-- Improve model accuracy and evaluation
-- Analyze complete news articles
-- Add source verification
-- Deploy the application online
+1. Clone the repository:
+   "git clone https://github.com/sudheer-dev-code/fake-news-detection.git"
 
-## Author
-SUDHEER D
+2. Open the project folder:
+   "cd fake-news-detection"
 
-Fake News Detection
+3. Install dependencies:
+   "pip install -r requirements.txt"
+
+4. Run the application:
+   "streamlit run app.py"
+
+Project Structure
+
+- "app.py" – Main Streamlit application
+- "balanced_news.csv.gz" – Dataset used by the application
+- "news.csv" – Original dataset file
+- "requirements.txt" – Required Python libraries
+- "README.md" – Project documentation
+
+Future Improvements
+
+- Use larger and more diverse datasets.
+- Improve model performance and generalization.
+- Explore advanced NLP and deep learning techniques.
+- Add reliable external fact-checking sources.
+
+Author
+Sudheer D.
