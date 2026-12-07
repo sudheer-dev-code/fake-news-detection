@@ -7,7 +7,10 @@ The Fake News Detection System is a machine learning web application that predic
 The application uses Natural Language Processing (NLP) and machine learning techniques to analyze news text and display a prediction.
 
 Note: This tool predicts based on learned text patterns. It does not independently verify news facts.
+## Live Demo
 
+Try the Fake News Detection System:
+[Open Live Application](https://fake-news-detection-b4mbxgpottbyyjpdds9xzy.streamlit.app/)
 Technologies Used
 
 - Python
