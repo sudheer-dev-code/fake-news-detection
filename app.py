@@ -29,7 +29,7 @@ st.write(
 # ---------------- LOAD DATASET ----------------
 @st.cache_data
 def load_data():
-    data = pd.read_csv("news.csv")
+    data = pd.read_csv("balanced_news.csv.gz.")
 
     required_columns = {"text", "label"}
     if not required_columns.issubset(data.columns):
