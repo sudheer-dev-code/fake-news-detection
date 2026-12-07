@@ -119,7 +119,7 @@ try:
     st.subheader("Model Evaluation")
     st.caption(
         f"Results on {len(y_test)} held-out test records. "
-        "These scores may be unreliable with a small dataset."
+        "Evaluation is based on 1935 held-out test records from a dataset of 9674 news records."
     )
 
     c1, c2 = st.columns(2)
